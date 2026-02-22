@@ -1,0 +1,17 @@
+/* Basic styles for the barcode generator */
+html,body{height:100%;margin:0;font-family:Arial,Helvetica,sans-serif;background:#f5f7fb;color:#111}
+.card{max-width:520px;margin:6vh auto;padding:20px;border-radius:8px;background:#fff;box-shadow:0 6px 18px rgba(16,24,40,0.08);text-align:center}
+.card h2{margin:0 0 12px;font-size:1.25rem}
+#barcodeInput{width:100%;padding:10px;border:1px solid #d1d5db;border-radius:6px;margin:10px 0;box-sizing:border-box}
+button{padding:10px 14px;border:none;background:#2563eb;color:#fff;border-radius:6px;cursor:pointer}
+button:active{transform:translateY(1px)}
+svg#barcode{display:block;margin:16px auto 0}
+
+/* Responsive */
+@media (max-width:480px){.card{margin:4vh 12px;padding:16px}}
+
+/* Preview box for generated barcode image */
+.preview{margin-top:14px}
+.free-box{min-height:120px;border:2px dashed #e2e8f0;border-radius:8px;display:flex;align-items:center;justify-content:center;background:#fff}
+.free-box img{max-width:100%;max-height:160px;display:block}
+
